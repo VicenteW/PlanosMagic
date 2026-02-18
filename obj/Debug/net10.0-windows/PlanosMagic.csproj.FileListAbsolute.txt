@@ -1,0 +1,14 @@
+C:\Users\user\Documents\PlanosMagic\bin\Debug\net10.0-windows\PlanosMagic.exe
+C:\Users\user\Documents\PlanosMagic\bin\Debug\net10.0-windows\PlanosMagic.deps.json
+C:\Users\user\Documents\PlanosMagic\bin\Debug\net10.0-windows\PlanosMagic.runtimeconfig.json
+C:\Users\user\Documents\PlanosMagic\bin\Debug\net10.0-windows\PlanosMagic.dll
+C:\Users\user\Documents\PlanosMagic\bin\Debug\net10.0-windows\PlanosMagic.pdb
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\PlanosMagic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\PlanosMagic.AssemblyInfoInputs.cache
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\PlanosMagic.AssemblyInfo.cs
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\PlanosMagic.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\PlanosMagic.dll
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\refint\PlanosMagic.dll
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\PlanosMagic.pdb
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\PlanosMagic.genruntimeconfig.cache
+C:\Users\user\Documents\PlanosMagic\obj\Debug\net10.0-windows\ref\PlanosMagic.dll
